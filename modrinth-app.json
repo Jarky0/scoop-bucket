@@ -1,12 +1,12 @@
 {
-    "version": "0.24.1",
+    "version": "0.24.2",
     "description": "A modern Minecraft launcher for mods, modpacks, and more from Modrinth",
     "homepage": "https://modrinth.com/app",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/modrinth/code/releases/download/v0.24.1/Modrinth.App_0.24.1_x64-setup.exe",
-            "hash": "b3eb5591c6d5147c01bc02b16955b996b0bc75136a1012e188671099b546b65a"
+            "url": "https://github.com/modrinth/code/releases/download/v0.24.2/Modrinth.App_0.24.2_x64-setup.exe",
+            "hash": "af0ac0c8c6f74923e60d0f16a1ffb61e125c4dd8aa9fd2e557349b6e0c0e5f1b"
         }
     },
     "pre_install": [
